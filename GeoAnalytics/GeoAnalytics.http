@@ -1,0 +1,6 @@
+@GeoBusiness_HostAddress = http://localhost:5076
+
+GET {{GeoBusiness_HostAddress}}/api/company/get-all-company-places-by-id/3
+Accept: application/json
+
+###
